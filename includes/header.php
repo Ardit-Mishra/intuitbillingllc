@@ -86,7 +86,7 @@ $page_desc  = $page_desc  ?? 'Monthly bookkeeping, cleanup and financial reporti
       </ul>
       <div class="nav-actions">
         <a class="nav-pay" href="/pay.php" <?= is_current('pay') ? 'aria-current="page"' : '' ?>>
-          <?= icon('receipt', 'icon icon-sm') ?> Pay invoice
+          <?= icon('receipt', 'icon icon-sm') ?> Payment information
         </a>
         <a class="btn btn-ghost btn-call" href="<?= e(tel_href($company['phone_e164'])) ?>">
           <?= icon('phone', 'icon icon-sm') ?>

@@ -43,16 +43,19 @@ include __DIR__ . '/includes/header.php';
 
     <h2>Cancelling</h2>
     <p>
-      Request cancellation by emailing <a href="mailto:<?= e(cfg('company.email')) ?>"><?= e(cfg('company.email')) ?></a>
-      or calling us. The notice period, effective date, renewal and any remaining amount due are
+      You can request cancellation at any time by emailing <a href="mailto:<?= e(cfg('company.email')) ?>"><?= e(cfg('company.email')) ?></a>
+      or calling us. We do not require a long-term service contract. The effective date, renewal and any remaining amount due are
       determined by your written subscription or project agreement. We will confirm your request
       and explain the next steps for your records.
     </p>
 
-    <h2>Refunds</h2>
+    <h2>30-day money-back guarantee</h2>
+    <p>Every payment is eligible for a full refund when you request it within 30 calendar days of its payment date. This includes monthly and annual subscription payments and payments for completed service work. Each payment has its own 30-day period.</p>
+
+    <h2>Refunds after 30 days</h2>
     <ul class="check-list">
       <li><?= icon('check') ?><span><strong>Work not yet started.</strong> Contact us promptly so we can review the charge and the terms of your agreement.</span></li>
-      <li><?= icon('check') ?><span><strong>Work in progress or delivered.</strong> Eligibility depends on the work completed and the written terms for your arrangement.</span></li>
+      <li><?= icon('check') ?><span><strong>Work in progress or delivered.</strong> After the guarantee period, eligibility depends on the work completed and the written terms for your arrangement.</span></li>
       <li><?= icon('check') ?><span><strong>Duplicate or incorrect charge.</strong> Contact support with the invoice or payment reference so we can investigate and correct it.</span></li>
     </ul>
 

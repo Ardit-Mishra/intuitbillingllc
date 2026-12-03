@@ -49,7 +49,7 @@
           <li><a href="/index.php#how">How it works</a></li>
           <li><a href="/index.php#faq">FAQ</a></li>
           <li><a href="/contact.php">Contact</a></li>
-          <li><a href="/pay.php">Pay an invoice</a></li>
+          <li><a href="/pay.php">Payment information</a></li>
         </ul>
       </nav>
 

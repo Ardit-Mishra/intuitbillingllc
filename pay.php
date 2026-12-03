@@ -23,7 +23,7 @@ $prefill_ref = isset($_GET['ref']) && is_string($_GET['ref'])
     ? substr(preg_replace('/[^A-Za-z0-9\-\s]/', '', $_GET['ref']), 0, 40)
     : '';
 
-$page_title = 'Pay your invoice — Intuit Billings';
+$page_title = 'Payment information — Intuit Billings';
 $page_desc  = 'Card payments are not available online yet. Contact Intuit Billings about your invoice.';
 include __DIR__ . '/includes/header.php';
 ?>
@@ -31,7 +31,7 @@ include __DIR__ . '/includes/header.php';
 <section class="page-hero">
   <div class="shell">
     <span class="eyebrow">Payments</span>
-    <h1>Pay your invoice</h1>
+    <h1>Payment information</h1>
     <p>
       Online card payments are not available yet. Please contact us about your invoice.
     </p>

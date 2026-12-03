@@ -221,7 +221,7 @@ $site = [
         ],
         [
             'q' => 'Is there a contract or a minimum term?',
-            'a' => 'Standard monthly plans and quoted annual arrangements have different terms. Your written agreement states the subscription period, renewal, notice, and cancellation terms before you pay.',
+            'a' => 'We do not require a long-term service contract. Standard monthly plans and quoted annual arrangements have different billing periods. You can request cancellation at any time; the effective date and any remaining balance are explained in your written terms. Every payment has a 30-day money-back guarantee from its payment date.',
         ],
         [
             'q' => 'How do you keep my financial data secure?',
@@ -232,7 +232,7 @@ $site = [
         ['q' => 'How much do your services cost?', 'a' => 'Standard monthly plans are Starter $299, Growth $549 and Full-Service $949. Customized work, payroll requirements and annual arrangements are quoted based on scope; you receive the total before payment.'],
         ['q' => 'How will I receive my invoice?', 'a' => 'We provide an invoice or written billing document showing the services, amount due, currency and payment instructions. Contact support if you need another copy.'],
         ['q' => 'What happens if my payment is declined?', 'a' => 'A declined payment is not a completed charge. Contact customer support for the outstanding amount and available payment options; any service or late-payment consequences are governed by your written agreement.'],
-        ['q' => 'What is your cancellation and refund policy?', 'a' => 'It depends on your subscription or project agreement and work already delivered. See our Refund & Cancellation Policy and the terms on your invoice or engagement letter.'],
+        ['q' => 'What is your cancellation and refund policy?', 'a' => 'You can request cancellation at any time. Every payment is eligible for a full refund within 30 calendar days of that payment date, including annual payments and completed work. After 30 days, your written terms apply. See our Refund & Cancellation Policy.'],
         ['q' => 'Do you have a physical office?', 'a' => 'Our listed business address is 7410 N Hoyne Ave, Chicago, IL 60645. Services can be delivered remotely; contact us before visiting in person.'],
         ['q' => 'How do I contact customer support?', 'a' => 'Email customersupport@intuitbillings.com or call +1 (800) 986-5516 during the hours listed on our contact page.'],
     ],
