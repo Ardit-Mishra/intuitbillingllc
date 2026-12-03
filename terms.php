@@ -53,8 +53,8 @@ include __DIR__ . '/includes/header.php';
 
     <h2>4. Fees and payment</h2>
     <p>
-      Fees are as stated in your engagement letter and are quoted in US dollars. Monthly service is
-      billed as stated in the accepted agreement; project work is billed as agreed in writing before it starts. Invoices are
+      Fees are as stated in your engagement letter and are quoted in US dollars. Six-month and annual
+      services are billed as stated in the accepted agreement; additional work is billed as agreed in writing before it starts. Invoices are
       due according to the invoice. Any late-payment consequence must be specified in the accepted
       agreement and permitted by law.
       Billing, cancellation and refunds are set out in our
@@ -85,8 +85,9 @@ include __DIR__ . '/includes/header.php';
 
     <h2>8. Term and termination</h2>
     <p>
-      Either of us may end a monthly engagement with <?= (int) cfg('legal.notice_days') ?> days&rsquo; written
-      notice. We may suspend or end services immediately if we are asked to do something unlawful
+      You can request cancellation of a six-month or annual engagement at any time. The effective date,
+      renewal and any amount due after the 30-day money-back guarantee follow the written terms accepted before payment.
+      We may suspend or end services immediately if we are asked to do something unlawful
       or unethical, if we are repeatedly denied the records we need to work, or if fees remain
       unpaid after notice.
     </p>

@@ -45,7 +45,7 @@ include __DIR__ . '/includes/header.php';
     <p>
       Delivering bookkeeping services requires access to your financial records: bank and credit
       card statements, invoices, receipts, payroll records and your accounting file. Bank
-      connections we use are read-only. We access this information solely to perform the services
+      connections and access methods are agreed during onboarding. We access this information solely to perform the services
       you have engaged us for.
     </p>
 
@@ -84,9 +84,8 @@ include __DIR__ . '/includes/header.php';
     <ul class="check-list">
       <li><?= icon('check') ?><span>Transport encryption (TLS) across the whole site.</span></li>
       <li><?= icon('check') ?><span>Do not submit card details through the contact form; this website does not currently accept online card payments.</span></li>
-      <li><?= icon('check') ?><span>Two-factor authentication on every system that holds client data.</span></li>
-      <li><?= icon('check') ?><span>Read-only bank connections, so we can see transactions but never move money.</span></li>
-      <li><?= icon('check') ?><span>Access removed on the day an engagement ends or a team member leaves.</span></li>
+      <li><?= icon('check') ?><span>We agree on appropriate access and record-sharing methods during onboarding.</span></li>
+      <li><?= icon('check') ?><span>Contact us to confirm the controls used for your records before sharing sensitive information.</span></li>
     </ul>
 
     <h2>Your rights</h2>

@@ -8,7 +8,7 @@ $site = [
     'company' => [
         'name'        => 'Intuit Billings',
         'short_name'  => 'IB',
-        'tagline'     => 'Clean books, closed on time, every month.',
+        'tagline'     => 'Bookkeeping arranged around your business.',
         'founded'     => 2026,
         'phone'       => '+1 (800) 986-5516',
         'phone_e164'  => '+18009865516',
@@ -21,12 +21,8 @@ $site = [
         'response'    => 'We reply to every inquiry within one business day.',
     ],
 
-    // Swap these for your real profile URLs.
-    'social' => [
-        'LinkedIn' => '#',
-        'Google'   => '#',
-        'Yelp'     => '#',
-    ],
+    // Add confirmed profile URLs when available.
+    'social' => [],
 
     // Certifications you ACTUALLY hold. Left empty on purpose — the badges
     // disappear from the site until you add real ones. Never list a
@@ -39,23 +35,23 @@ $site = [
     // Commitments, not history. A new practice has no track record to quote,
     // so these are promises you can actually keep from day one.
     'stats' => [
-        ['value' => '10 days',  'label' => 'to close your books, every month'],
+        ['value' => '6 months', 'label' => 'service option'],
         ['value' => 'Flat fee', 'label' => 'agreed in writing before we start'],
         ['value' => '1 day',    'label' => 'to answer any email you send us'],
-        ['value' => 'Flexible billing', 'label' => 'monthly plans and quoted annual options'],
+        ['value' => '12 months', 'label' => 'annual service option'],
     ],
 
     'services' => [
         [
-            'slug'  => 'monthly-bookkeeping',
+            'slug'  => 'bookkeeping',
             'icon'  => 'ledger',
-            'title' => 'Monthly Bookkeeping',
-            'blurb' => 'Transaction categorization, general ledger reconciliation, and organized monthly financial records.',
+            'title' => 'Bookkeeping',
+            'blurb' => 'Transaction categorization, general ledger reconciliation, and organized financial records on the schedule agreed with you.',
             'points' => [
                 'Bank, credit card and loan reconciliation',
                 'Accounts payable and receivable tracking',
                 'Chart of accounts built for your industry',
-                'Monthly close checklist you can audit',
+                'Documented reconciliation checklist',
             ],
         ],
         [
@@ -76,10 +72,10 @@ $site = [
             'title' => 'Financial Reporting',
             'blurb' => 'Financial statement preparation, billing and accounting support, and a plain-English summary of what changed.',
             'points' => [
-                'Monthly statement package',
+                'Financial statement preparation',
                 'Budget-to-actual variance reporting',
                 'Class, location or project-level tracking',
-                'Quarterly review call with your bookkeeper',
+                'Review call when included in your agreement',
             ],
         ],
         [
@@ -120,49 +116,29 @@ $site = [
         ],
     ],
 
-    // Placeholder pricing — replace with your own rates before launch.
+    // Total prices provided by the business owner for each service term.
     'pricing' => [
         [
-            'name'     => 'Starter',
-            'price'    => 299,
-            'period'   => '/month',
-            'best_for' => 'Sole proprietors and new LLCs',
+            'name'     => 'Six-month service',
+            'price'    => 649,
+            'period'   => 'total for 6 months',
+            'best_for' => 'A six-month bookkeeping arrangement',
             'features' => [
-                'Up to 150 transactions / month',
-                '2 bank or credit card accounts',
-                'Monthly P&amp;L and balance sheet',
-                'Email support, 1 business day',
-                'Year-end CPA handoff package',
+                'Bookkeeping scope confirmed in writing',
+                'Delivery schedule agreed before payment',
+                '30-day money-back guarantee on every payment',
             ],
             'featured' => false,
         ],
         [
-            'name'     => 'Growth',
-            'price'    => 549,
-            'period'   => '/month',
-            'best_for' => 'Established businesses with a team',
+            'name'     => 'Annual service',
+            'price'    => 999,
+            'period'   => 'total for 12 months',
+            'best_for' => 'A twelve-month bookkeeping arrangement',
             'features' => [
-                'Up to 500 transactions / month',
-                'Up to 6 financial accounts',
-                'Full monthly statement package',
-                'Accounts payable &amp; receivable',
-                'Payroll reconciliation',
-                'Quarterly review call',
-            ],
-            'featured' => true,
-        ],
-        [
-            'name'     => 'Full-Service',
-            'price'    => 949,
-            'period'   => '/month',
-            'best_for' => 'Multi-entity and multi-state operators',
-            'features' => [
-                'Unlimited transactions',
-                'Unlimited accounts &amp; entities',
-                'Sales tax filing included',
-                'Class / project-level reporting',
-                'Dedicated bookkeeper &amp; direct line',
-                'Monthly review call',
+                'Bookkeeping scope confirmed in writing',
+                'Delivery schedule agreed before payment',
+                '30-day money-back guarantee on every payment',
             ],
             'featured' => false,
         ],
@@ -170,9 +146,9 @@ $site = [
 
     'steps' => [
         ['title' => 'Free 30-minute call', 'body' => 'We look at your current file together, find what is broken, and tell you honestly whether you need us.'],
-        ['title' => 'Clear proposal',   'body' => 'You get a written scope and pricing for the monthly or quoted annual arrangement you choose.'],
-        ['title' => 'Onboarding in 7 days','body' => 'We take over your file, clean up the opening balances and set a close calendar you can plan around.'],
-        ['title' => 'Books closed monthly','body' => 'Statements land by the 10th with a short note on what moved and what needs your attention.'],
+        ['title' => 'Clear proposal',   'body' => 'You choose a six-month or annual service term, with scope and delivery dates agreed in writing.'],
+        ['title' => 'Onboarding','body' => 'We collect the records and access needed for the work, then confirm the delivery timetable in your agreement.'],
+        ['title' => 'Work delivered','body' => 'Statements and other agreed work are delivered on the schedule in your agreement.'],
     ],
 
     // No testimonials yet — a new practice has no clients to quote. Add real
@@ -188,13 +164,13 @@ $site = [
         ],
         [
             'icon'  => 'receipt',
-            'title' => 'Founding-client pricing, held',
-            'body'  => 'The rate you start on is the rate you keep. Our first clients get it locked for as long as they stay, which is the honest trade for joining early.',
+            'title' => 'Pricing stated up front',
+            'body'  => 'The total price for your chosen service term is shown clearly. Any additional work is quoted before it begins.',
         ],
         [
             'icon'  => 'shield',
             'title' => 'Choose a billing arrangement',
-            'body'  => 'Choose a standard monthly plan or ask about a custom annual arrangement. We put the scope, price and cancellation terms in writing before you sign.',
+            'body'  => 'Choose a six-month or annual arrangement. We put the scope, price, delivery schedule and cancellation terms in writing before you pay.',
         ],
     ],
 
@@ -209,7 +185,7 @@ $site = [
         ],
         [
             'q' => 'How far behind can I be before it is too late?',
-            'a' => 'As long as you can get us bank statements and receipts, the books can be reconstructed — a file three years behind is still recoverable. Catch-up work is quoted separately from your monthly fee as a one-time flat amount, agreed before any work starts.',
+            'a' => 'As long as you can get us bank statements and receipts, the books can be reconstructed — a file three years behind is still recoverable. Catch-up work is quoted separately as a one-time flat amount, agreed before any work starts.',
         ],
         [
             'q' => 'Are you a CPA firm? Can you file my tax return?',
@@ -221,16 +197,16 @@ $site = [
         ],
         [
             'q' => 'Is there a contract or a minimum term?',
-            'a' => 'We do not require a long-term service contract. Standard monthly plans and quoted annual arrangements have different billing periods. You can request cancellation at any time; the effective date and any remaining balance are explained in your written terms. Every payment has a 30-day money-back guarantee from its payment date.',
+            'a' => 'We offer six-month and annual service arrangements. You can request cancellation at any time; the effective date and any remaining balance are explained in your written terms. Every payment has a 30-day money-back guarantee from its payment date.',
         ],
         [
             'q' => 'How do you keep my financial data secure?',
-            'a' => 'Bank connections are read-only, documents move through an encrypted client portal rather than email, every team member uses hardware two-factor authentication, and access is removed the day an engagement ends.',
+            'a' => 'We agree on a suitable way to exchange financial and payroll records during onboarding. Please do not send sensitive records through the public contact form. Ask us about the systems and controls used for your engagement before sharing access.',
         ],
-        ['q' => 'Do you offer monthly and annual subscriptions?', 'a' => 'The published plans show monthly prices. Custom annual arrangements may be quoted separately. The subscription period, renewal terms and cancellation rules are set out in your written agreement before you pay.'],
+        ['q' => 'Do you offer six-month and annual service?', 'a' => 'Yes. Our service terms are six months or one year. The scope, delivery schedule, payment timing, renewal terms and cancellation process are set out in your written agreement before you pay.'],
         ['q' => 'Do you provide payroll services?', 'a' => 'We offer payroll processing support, payroll record management and payroll-to-ledger reconciliation. The exact tasks and any payroll platform costs are specified in your proposal.'],
-        ['q' => 'How much do your services cost?', 'a' => 'Standard monthly plans are Starter $299, Growth $549 and Full-Service $949. Customized work, payroll requirements and annual arrangements are quoted based on scope; you receive the total before payment.'],
-        ['q' => 'How will I receive my invoice?', 'a' => 'We provide an invoice or written billing document showing the services, amount due, currency and payment instructions. Contact support if you need another copy.'],
+        ['q' => 'How much do your services cost?', 'a' => 'The six-month service is $649 total and the annual service is $999 total, in USD. Any additional work or payroll requirements are quoted separately and agreed before payment.'],
+        ['q' => 'Can I get an invoice?', 'a' => 'Yes. We will provide an invoice when you ask for one. Contact customer support by email or phone to request it.'],
         ['q' => 'What happens if my payment is declined?', 'a' => 'A declined payment is not a completed charge. Contact customer support for the outstanding amount and available payment options; any service or late-payment consequences are governed by your written agreement.'],
         ['q' => 'What is your cancellation and refund policy?', 'a' => 'You can request cancellation at any time. Every payment is eligible for a full refund within 30 calendar days of that payment date, including annual payments and completed work. After 30 days, your written terms apply. See our Refund & Cancellation Policy.'],
         ['q' => 'Do you have a physical office?', 'a' => 'Our listed business address is 7410 N Hoyne Ave, Chicago, IL 60645. Services can be delivered remotely; contact us before visiting in person.'],
@@ -260,12 +236,12 @@ $site = [
         'entity'         => 'Intuit Billings LLC',
         'state'          => 'Illinois',
         'governing_law'  => 'the State of Illinois',
-        'effective_date' => 'October 13, 2026',
+        'effective_date' => 'December 3, 2026',
         'privacy_email'  => 'customersupport@intuitbillings.com',
         // What the client sees on their card statement — set this to match
         // the descriptor configured in your Square dashboard.
         'descriptor'     => 'INTUIT BILLINGS',
-        'refund_days'    => 14,
+        'refund_days'    => 30,
         'notice_days'    => 30,
     ],
 

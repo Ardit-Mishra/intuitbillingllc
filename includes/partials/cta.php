@@ -2,7 +2,7 @@
   <div class="shell cta-inner">
     <div>
       <h2><?= $cta_heading ?? 'Find out what your books are actually telling you.' ?></h2>
-      <p><?= $cta_body ?? 'Book a free 30-minute review. We will look at your file together, tell you what is wrong with it, and quote a flat monthly fee — no obligation and no sales script.' ?></p>
+      <p><?= $cta_body ?? 'Book a free 30-minute review. We will look at your file together and explain our six-month and annual options.' ?></p>
       <div class="cta-actions mt-md">
         <a class="btn btn-primary btn-lg btn-arrow" href="/contact.php">
           Request a free quote <?= icon('arrow', 'icon icon-sm') ?>

@@ -3,7 +3,7 @@ require_once __DIR__ . '/functions.php';
 
 $company    = cfg('company');
 $page_title = $page_title ?? $company['name'];
-$page_desc  = $page_desc  ?? 'Monthly bookkeeping, cleanup and financial reporting for US small businesses. Flat monthly fees, books closed by the 10th.';
+$page_desc  = $page_desc  ?? 'Bookkeeping, cleanup and financial reporting for US small businesses. Six-month and annual service options.';
 ?>
 <!doctype html>
 <html lang="en">

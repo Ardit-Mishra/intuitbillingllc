@@ -16,7 +16,7 @@
       </ul>
       <a class="btn <?= $plan['featured'] ? 'btn-primary' : 'btn-ghost' ?> btn-block"
          href="/contact.php?plan=<?= urlencode($plan['name']) ?>">Get started</a>
-      <p class="price-foot">Monthly price shown. 30-day money-back guarantee on every payment.</p>
+      <p class="price-foot">Total for the stated service term. Every payment has a 30-day money-back guarantee from its payment date.</p>
     </div>
   <?php endforeach; ?>
 </div>
