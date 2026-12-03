@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /thanks.php
+Disallow: /receipt.php
+Disallow: /pay-process.php
+Disallow: /storage/
+
+Sitemap: /sitemap.xml
