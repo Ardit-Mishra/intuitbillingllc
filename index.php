@@ -1,7 +1,9 @@
 <?php
 require_once __DIR__ . '/includes/functions.php';
-$page_title = 'Intuit Billings — Monthly bookkeeping for US small businesses';
-$page_desc  = 'Flat-fee monthly bookkeeping, cleanup and catch-up, payroll and sales tax support for US small businesses. Books closed by the 10th, every month.';
+$page_title = 'Intuit Billings — Six-month and annual bookkeeping';
+$page_desc  = 'Bookkeeping, financial reporting and payroll support with six-month and annual service options for US small businesses.';
+$share_title = 'Intuit Billings | Bookkeeping Services';
+$share_desc  = 'Bookkeeping, financial reporting, and payroll support for small businesses.';
 include __DIR__ . '/includes/header.php';
 ?>
 
@@ -13,7 +15,7 @@ include __DIR__ . '/includes/header.php';
       <p class="hero-lede">
         Intuit Billings keeps your transactions categorized, your accounts reconciled,
         your payroll records maintained, and your financial statements organized — with
-        transparent pricing, flexible subscription options, and dedicated bookkeeping support.
+        transparent six-month and annual pricing and dedicated bookkeeping support.
       </p>
 
       <div class="hero-cta">
@@ -39,12 +41,12 @@ include __DIR__ . '/includes/header.php';
       <?php endif; ?>
     </div>
 
-    <!-- Illustrative monthly-close summary, not live data. -->
-    <div class="close-card reveal" aria-label="Example of a monthly close summary">
+    <!-- Illustrative work summary, not live data. -->
+    <div class="close-card reveal" aria-label="Example of a bookkeeping summary">
       <div class="close-card-top">
         <div>
-          <strong>Your monthly close</strong><br>
-          <span>What lands in your inbox each month</span>
+          <strong>Your books, organized</strong><br>
+          <span>Example of agreed bookkeeping work</span>
         </div>
         <span class="badge-done"><?= icon('check', 'icon icon-sm') ?> Closed</span>
       </div>
@@ -71,8 +73,8 @@ include __DIR__ . '/includes/header.php';
         </div>
       </div>
       <div class="close-card-foot">
-        <span>Statements delivered<br><strong>Oct 8</strong></span>
-        <span>Days to close<br><strong>5</strong></span>
+        <span>Statements<br><strong>Organized</strong></span>
+        <span>Schedule<br><strong>Agreed</strong></span>
       </div>
     </div>
   </div>
@@ -96,7 +98,7 @@ include __DIR__ . '/includes/header.php';
     <div class="section-head">
       <span class="eyebrow">What we do</span>
       <h2>Everything between your receipts and your CPA</h2>
-      <p>Pick the pieces you need. Most clients start with monthly bookkeeping and add payroll or sales tax once the books are current.</p>
+      <p>Choose the services you need for a six-month or annual engagement. The work and delivery schedule are set out in your agreement.</p>
     </div>
 
     <div class="grid grid-3">
@@ -126,7 +128,7 @@ include __DIR__ . '/includes/header.php';
   <div class="shell">
     <div class="section-head">
       <span class="eyebrow">How it works</span>
-      <h2>From first call to closed books in about two weeks</h2>
+      <h2>From first call to an agreed plan</h2>
       <p>You will know the price and the scope before you commit to anything.</p>
     </div>
 
@@ -144,9 +146,9 @@ include __DIR__ . '/includes/header.php';
 <section class="section">
   <div class="shell">
     <div class="section-head center">
-      <span class="eyebrow">Flat monthly pricing</span>
+      <span class="eyebrow">Six-month and annual pricing</span>
       <h2>Know the number before you sign</h2>
-      <p>Every plan includes your own bookkeeper, a documented monthly close and a year-end package built for your CPA.</p>
+      <p>Choose a six-month or annual service term. We confirm the scope and delivery schedule before you pay.</p>
     </div>
 
     <?php include __DIR__ . '/includes/partials/pricing-cards.php'; ?>

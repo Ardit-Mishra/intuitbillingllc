@@ -5,7 +5,7 @@ $errors    = flash_get('pay_errors', []);
 $pay_fail  = flash_get('pay_fail');
 $configured = !defined('NETLIFY_STATIC_BUILD') && square_is_configured();
 
-// Quick-select buttons use the monthly plan prices.
+// Quick-select buttons use the total term prices if payment processing is enabled.
 $plans = cfg('pricing');
 
 // One idempotency key per rendered form: a double-submit cannot double-charge.
@@ -24,7 +24,7 @@ $prefill_ref = isset($_GET['ref']) && is_string($_GET['ref'])
     : '';
 
 $page_title = 'Payment information — Intuit Billings';
-$page_desc  = 'Card payments are not available online yet. Contact Intuit Billings about your invoice.';
+$page_desc  = 'Card payments are not available online yet. Contact Intuit Billings to request an invoice or discuss payment options.';
 include __DIR__ . '/includes/header.php';
 ?>
 
@@ -33,7 +33,7 @@ include __DIR__ . '/includes/header.php';
     <span class="eyebrow">Payments</span>
     <h1>Payment information</h1>
     <p>
-      Online card payments are not available yet. Please contact us about your invoice.
+      Online card payments are not available yet. Contact us to request an invoice or discuss payment options.
     </p>
   </div>
 </section>
@@ -48,7 +48,7 @@ include __DIR__ . '/includes/header.php';
           <?= icon('receipt', 'icon icon-sm') ?>
           <div>
             <strong>Card payments are not switched on yet</strong>
-            We are finishing setup with our payment processor. In the meantime, call us on
+            Online card checkout is unavailable. Please call us on
             <a href="<?= e(tel_href(cfg('company.phone_e164'))) ?>"><?= e(cfg('company.phone')) ?></a>
             to discuss payment options.
           </div>
@@ -186,8 +186,8 @@ include __DIR__ . '/includes/header.php';
     <div style="display:grid;gap:1.25rem">
       <aside class="call-panel">
         <div>
-          <h2>Questions about an invoice?</h2>
-          <p>Call before you pay if anything on it does not look right. We would rather fix it than refund it.</p>
+          <h2>Need an invoice?</h2>
+          <p>Ask us for an invoice by phone or email. We will provide one when you request it.</p>
         </div>
         <a class="call-big" href="<?= e(tel_href(cfg('company.phone_e164'))) ?>">
           <?= icon('phone', 'icon') ?><?= e(cfg('company.phone')) ?>
@@ -201,24 +201,15 @@ include __DIR__ . '/includes/header.php';
       <div class="card">
         <h3 style="font-size:1.1rem;margin-bottom:1rem">What this pays for</h3>
         <p style="font-size:.93rem;color:var(--muted);margin-bottom:1rem">
-          Professional bookkeeping services for US businesses &mdash; monthly bookkeeping, cleanup
+          Professional bookkeeping services for US businesses &mdash; bookkeeping, cleanup
           and catch-up work, financial reporting, payroll support and sales tax filing. Services
-          are delivered to the schedule in your engagement letter; monthly books close within ten
-          days of month end. Nothing is shipped.
+          are delivered to the schedule in your engagement letter. Nothing is shipped.
         </p>
         <p style="font-size:.93rem;color:var(--muted)">
           See the <a href="/refunds.php">Refund &amp; Cancellation Policy</a> before paying.
         </p>
       </div>
 
-      <div class="card">
-        <h3 style="font-size:1.1rem;margin-bottom:1rem">Other ways to pay</h3>
-        <ul class="check-list">
-          <li><?= icon('check') ?><span><strong>ACH bank transfer</strong> &mdash; no processing fee. Ask us for details.</span></li>
-          <li><?= icon('check') ?><span><strong>Cheque</strong> &mdash; payable to <?= e(cfg('company.name')) ?>, posted to the office address.</span></li>
-          <li><?= icon('check') ?><span><strong>Autopay</strong> &mdash; monthly clients can keep a card on file so invoices settle automatically.</span></li>
-        </ul>
-      </div>
     </div>
   </div>
 </section>

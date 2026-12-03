@@ -234,7 +234,7 @@ include __DIR__ . '/includes/header.php';
         <ol class="next-steps">
           <li><b>1</b><span>We reply within one business day to book a 30-minute call.</span></li>
           <li><b>2</b><span>On the call we review your current file and find what is broken.</span></li>
-          <li><b>3</b><span>You get a written scope and a flat monthly fee &mdash; no obligation.</span></li>
+          <li><b>3</b><span>You get a written scope, delivery schedule and total price before you pay.</span></li>
           <li><b>4</b><span>If you say yes, onboarding takes about a week.</span></li>
         </ol>
       </div>

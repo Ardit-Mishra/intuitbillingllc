@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/includes/functions.php';
 $page_title = 'Bookkeeping Services — Intuit Billings';
-$page_desc  = 'Monthly bookkeeping, cleanup and catch-up, financial reporting, payroll support, sales tax filing and year-end CPA handoff for US small businesses.';
+$page_desc  = 'Bookkeeping, cleanup and catch-up, financial reporting, payroll support, sales tax filing and year-end CPA handoff for US small businesses.';
 include __DIR__ . '/includes/header.php';
 ?>
 
@@ -10,7 +10,7 @@ include __DIR__ . '/includes/header.php';
     <span class="eyebrow">Services</span>
     <h1>Bookkeeping, done properly</h1>
     <p>
-      Six services that cover the whole month: recording and reconciling what happened,
+      Bookkeeping services arranged around your agreed schedule: recording and reconciling what happened,
       reporting what it means, and handing your CPA a file they do not have to rebuild.
     </p>
     <div class="hero-cta">
@@ -32,7 +32,7 @@ include __DIR__ . '/includes/header.php';
           <p><?= $service['blurb'] ?></p>
         </div>
         <div class="card">
-          <h3 style="font-size:1rem;margin-bottom:1rem">What is included</h3>
+          <h3 style="font-size:1rem;margin-bottom:1rem">Tasks available</h3>
           <ul class="check-list">
             <?php foreach ($service['points'] as $point): ?>
               <li><?= icon('check') ?><span><?= $point ?></span></li>
@@ -40,7 +40,7 @@ include __DIR__ . '/includes/header.php';
           </ul>
           <p class="mt-md" style="font-size:.9rem;color:var(--muted)">
             Your written proposal confirms which tasks are included and any additional charge.
-            <a href="/pricing.php">Compare plans</a>.
+            <a href="/pricing.php">Compare service terms</a>.
           </p>
         </div>
       </article>
@@ -53,11 +53,7 @@ include __DIR__ . '/includes/header.php';
     <div class="section-head">
       <span class="eyebrow">Software</span>
       <h2>We work in your file, not ours</h2>
-      <p>
-        We are certified in QuickBooks Online and Xero and work daily in Wave, Zoho Books,
-        Gusto, Bill.com, Stripe, Square and Shopify. If you already have a file, we take it
-        over as it is. If you do not, we set one up at no extra charge during onboarding.
-      </p>
+      <p>Tell us which accounting and payroll platforms you use. We confirm the systems and setup work covered by your proposal before the engagement begins.</p>
     </div>
     <div class="chip-row">
       <?php foreach ([

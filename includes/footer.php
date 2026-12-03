@@ -25,11 +25,13 @@
           </ul>
         <?php endif; ?>
 
-        <ul class="footer-social">
-          <?php foreach (cfg('social') as $label => $url): ?>
-            <li><a href="<?= e($url) ?>"><?= e($label) ?></a></li>
-          <?php endforeach; ?>
-        </ul>
+        <?php if (cfg('social')): ?>
+          <ul class="footer-social">
+            <?php foreach (cfg('social') as $label => $url): ?>
+              <li><a href="<?= e($url) ?>"><?= e($label) ?></a></li>
+            <?php endforeach; ?>
+          </ul>
+        <?php endif; ?>
       </div>
 
       <nav class="footer-col" aria-label="Services">

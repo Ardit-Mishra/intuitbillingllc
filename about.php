@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/includes/functions.php';
 $page_title = 'About — Intuit Billings';
-$page_desc  = 'Intuit Billings is a new US bookkeeping practice offering flat-fee monthly bookkeeping, a documented monthly close and founding-client pricing.';
+$page_desc  = 'Intuit Billings offers six-month and annual bookkeeping service with written scope and delivery schedules.';
 include __DIR__ . '/includes/header.php';
 ?>
 
@@ -26,16 +26,15 @@ include __DIR__ . '/includes/header.php';
         have a year reconstructed, and still has no idea what their margin was in June.
       </p>
       <p>
-        That is a bookkeeping problem, not a tax problem. Books that close every month cost
-        less than books rebuilt once a year, and they tell you something useful while you can
-        still act on it.
+        That is a bookkeeping problem, not a tax problem. Organized books are easier to review
+        and more useful than records rebuilt after a long delay.
       </p>
 
       <h3>How we work</h3>
       <p>
-        Every client gets a written close calendar and a checklist we actually complete —
-        reconciliation, accruals, payroll tie-out, review — before statements go out. You can
-        ask to see that checklist for any month, and we will send it.
+        Every client gets a written delivery schedule and a checklist for the agreed work —
+        reconciliation, accruals, payroll tie-out and review where applicable. You can
+        ask to see the checklist for work completed on your file.
       </p>
       <p>
         We are a bookkeeping practice and we say so plainly: we do not prepare income tax
@@ -73,7 +72,7 @@ include __DIR__ . '/includes/header.php';
         </div>
         <div>
           <dt>Taking on</dt>
-          <dd>Founding clients, at a rate held for as long as you stay</dd>
+          <dd>Six-month and annual service clients</dd>
         </div>
         <?php if (cfg('credentials')): ?>
           <div>
@@ -82,12 +81,12 @@ include __DIR__ . '/includes/header.php';
           </div>
         <?php endif; ?>
         <div>
-          <dt>Monthly close</dt>
-          <dd>Committed to within 10 days of month end</dd>
+          <dt>Service terms</dt>
+          <dd>Six months or one year; delivery follows your agreement</dd>
         </div>
         <div>
           <dt>Data security</dt>
-          <dd>Read-only bank connections, encrypted client portal, hardware two-factor on every account</dd>
+          <dd>Record-sharing method agreed during onboarding</dd>
         </div>
         <div>
           <dt>Office</dt>
@@ -110,10 +109,10 @@ include __DIR__ . '/includes/header.php';
     </div>
     <div class="grid grid-4">
       <?php foreach ([
-        ['icon' => 'clock',  'title' => 'Closed by the 10th', 'body' => 'Statements land within ten calendar days of month end, or we credit that month&rsquo;s fee.'],
+        ['icon' => 'clock',  'title' => 'Agreed delivery', 'body' => 'Your written agreement sets out the deliverables and timetable before work begins.'],
         ['icon' => 'receipt','title' => 'Flat fee, stated up front', 'body' => 'No hourly billing and no scope creep. If the work changes, we re-quote before doing it.'],
         ['icon' => 'people', 'title' => 'A named bookkeeper', 'body' => 'You know who does your books and you can reach them directly, not through a ticket queue.'],
-        ['icon' => 'shield', 'title' => 'Documented close', 'body' => 'A checklist you can audit for every month we have worked on your file.'],
+        ['icon' => 'shield', 'title' => 'Documented work', 'body' => 'A checklist you can review for the work completed on your file.'],
       ] as $vi => $value): ?>
         <article class="card value-card reveal">
           <span class="service-icon icon-fam-<?= ($vi % 6) + 1 ?>"><?= icon($value['icon'], 'icon icon-lg') ?></span>

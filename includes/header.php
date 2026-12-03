@@ -3,7 +3,11 @@ require_once __DIR__ . '/functions.php';
 
 $company    = cfg('company');
 $page_title = $page_title ?? $company['name'];
-$page_desc  = $page_desc  ?? 'Monthly bookkeeping, cleanup and financial reporting for US small businesses. Flat monthly fees, books closed by the 10th.';
+$page_desc  = $page_desc  ?? 'Bookkeeping, cleanup and financial reporting for US small businesses. Six-month and annual service options.';
+$share_title = $share_title ?? $page_title;
+$share_desc  = $share_desc ?? $page_desc;
+$share_base  = rtrim((string) (getenv('DEPLOY_PRIME_URL') ?: getenv('URL') ?: 'https://intuitbillingsllc.netlify.app'), '/');
+$share_image = $share_base . '/assets/img/share-card.png';
 ?>
 <!doctype html>
 <html lang="en">
@@ -13,9 +17,20 @@ $page_desc  = $page_desc  ?? 'Monthly bookkeeping, cleanup and financial reporti
 <title><?= e($page_title) ?></title>
 <meta name="description" content="<?= e($page_desc) ?>">
 <meta name="theme-color" content="#ffffff">
-<meta property="og:title" content="<?= e($page_title) ?>">
-<meta property="og:description" content="<?= e($page_desc) ?>">
+<meta property="og:title" content="<?= e($share_title) ?>">
+<meta property="og:description" content="<?= e($share_desc) ?>">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Intuit Billings">
+<meta property="og:image" content="<?= e($share_image) ?>">
+<meta property="og:image:secure_url" content="<?= e($share_image) ?>">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Intuit Billings — bookkeeping for small businesses">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="<?= e($share_title) ?>">
+<meta name="twitter:description" content="<?= e($share_desc) ?>">
+<meta name="twitter:image" content="<?= e($share_image) ?>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
