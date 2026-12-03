@@ -2,6 +2,8 @@
 require_once __DIR__ . '/includes/functions.php';
 $page_title = 'Intuit Billings — Six-month and annual bookkeeping';
 $page_desc  = 'Bookkeeping, financial reporting and payroll support with six-month and annual service options for US small businesses.';
+$share_title = 'Intuit Billings | Bookkeeping Services';
+$share_desc  = 'Bookkeeping, financial reporting, and payroll support for small businesses.';
 include __DIR__ . '/includes/header.php';
 ?>
 
