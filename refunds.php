@@ -25,17 +25,13 @@ include __DIR__ . '/includes/header.php';
 
     <h2>Billing</h2>
     <ul class="check-list">
-      <li><?= icon('check') ?><span><strong>Monthly service</strong> is billed in advance, on the same day each month, at the flat fee stated in your engagement letter.</span></li>
+      <li><?= icon('check') ?><span><strong>Monthly service</strong> follows the price and billing schedule in your written agreement.</span></li>
+      <li><?= icon('check') ?><span><strong>Annual arrangements</strong> are quoted separately, with the term, renewal and cancellation conditions stated before acceptance.</span></li>
       <li><?= icon('check') ?><span><strong>Catch-up and cleanup projects</strong> are billed as a one-time fixed fee agreed in writing before work starts. Projects over $2,000 are split 50% at the start and 50% on delivery.</span></li>
       <li><?= icon('check') ?><span><strong>Add-on services</strong> are billed monthly alongside your plan.</span></li>
       <li><?= icon('check') ?><span>All amounts are in <strong>US dollars (USD)</strong>. We charge no setup fee and no cancellation fee.</span></li>
     </ul>
-    <p>
-      Card payments appear on your statement as
-      <strong><?= e(cfg('legal.descriptor')) ?></strong>. If you see a charge you do not recognise,
-      call us on <a href="<?= e(tel_href(cfg('company.phone_e164'))) ?>"><?= e(cfg('company.phone')) ?></a>
-      before disputing it &mdash; we can almost always resolve it the same day.
-    </p>
+    <p>If you do not recognize an invoice or charge, contact us at <a href="<?= e(tel_href(cfg('company.phone_e164'))) ?>"><?= e(cfg('company.phone')) ?></a> so we can investigate.</p>
 
     <h2>When services are delivered</h2>
     <p>
@@ -47,35 +43,29 @@ include __DIR__ . '/includes/header.php';
 
     <h2>Cancelling</h2>
     <p>
-      Monthly service is month-to-month. There is no annual contract and no minimum term. Cancel
-      by emailing <a href="mailto:<?= e(cfg('company.email')) ?>"><?= e(cfg('company.email')) ?></a>
-      or calling us, with <?= (int) cfg('legal.notice_days') ?> days&rsquo; notice. You are billed for
-      the notice period and we close the books for every month in it, so you leave with records
-      that are current, not half-finished. Your files are exported to you at no charge.
+      Request cancellation by emailing <a href="mailto:<?= e(cfg('company.email')) ?>"><?= e(cfg('company.email')) ?></a>
+      or calling us. The notice period, effective date, renewal and any remaining amount due are
+      determined by your written subscription or project agreement. We will confirm your request
+      and explain the next steps for your records.
     </p>
 
     <h2>Refunds</h2>
     <ul class="check-list">
-      <li><?= icon('check') ?><span><strong>Work not yet started.</strong> A full refund, no questions asked, if you cancel before we begin work on the period you paid for.</span></li>
-      <li><?= icon('check') ?><span><strong>Work in progress.</strong> A pro-rata refund for the portion not yet delivered.</span></li>
-      <li><?= icon('check') ?><span><strong>Our error.</strong> If we miss our ten-day close commitment, that month&rsquo;s fee is credited or refunded in full at your choice.</span></li>
-      <li><?= icon('check') ?><span><strong>Duplicate or incorrect charge.</strong> Refunded in full as soon as you tell us, usually the same business day.</span></li>
-      <li><?= icon('check') ?><span><strong>Completed and delivered work</strong> is not refundable, because the service has been performed &mdash; but see below if you are unhappy with it.</span></li>
+      <li><?= icon('check') ?><span><strong>Work not yet started.</strong> Contact us promptly so we can review the charge and the terms of your agreement.</span></li>
+      <li><?= icon('check') ?><span><strong>Work in progress or delivered.</strong> Eligibility depends on the work completed and the written terms for your arrangement.</span></li>
+      <li><?= icon('check') ?><span><strong>Duplicate or incorrect charge.</strong> Contact support with the invoice or payment reference so we can investigate and correct it.</span></li>
     </ul>
 
     <h2>If you are not happy with the work</h2>
     <p>
-      Tell us within <?= (int) cfg('legal.refund_days') ?> days of delivery. We will re-perform the work at
-      no charge. If it still is not right after that, we refund the fee for the affected period in
-      full. We would rather fix it or refund it than argue about it.
+      Tell us what needs correction and provide the relevant invoice or deliverable. We will review
+      the issue and respond with the available correction or refund options under your agreement.
     </p>
 
     <h2>How refunds are paid</h2>
     <p>
-      Refunds go back to the original payment method, which for card payments means the same card
-      through Square. We process approved refunds within three business days; your bank then
-      typically takes five to ten business days to post it. We will email you a confirmation when
-      we send it.
+      Approved refunds are sent through the original payment channel where possible. The timing
+      depends on the payment provider and financial institution; we will confirm the status with you.
     </p>
 
     <h2>Requesting a refund</h2>

@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/includes/functions.php';
 $page_title = 'Pricing — Intuit Billings';
-$page_desc  = 'Flat monthly bookkeeping fees from $299/month. Month-to-month, no annual contract, catch-up work quoted as a one-time flat fee.';
+$page_desc  = 'Monthly bookkeeping plans from $299. Customized services and annual arrangements are quoted separately.';
 include __DIR__ . '/includes/header.php';
 ?>
 
@@ -10,9 +10,18 @@ include __DIR__ . '/includes/header.php';
     <span class="eyebrow">Pricing</span>
     <h1>Flat monthly fees</h1>
     <p>
-      You are billed the same amount every month, so bookkeeping becomes a line item you
-      can plan around instead of an invoice you dread. Month-to-month, cancel with 30 days notice.
+      Compare our standard monthly plans below. Customized services and annual arrangements
+      receive a separate written quote with their own billing and cancellation terms.
     </p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="shell legal-prose">
+    <h2>Customized Subscription Packages</h2>
+    <p>In addition to our standard monthly bookkeeping plans, we can quote customized service packages and annual subscription options based on your business requirements.</p>
+    <p>Pricing depends on the scope of services, payroll requirements, transaction volume and subscription arrangement. Your proposal states all applicable charges before payment. The monthly prices above are not annual prices.</p>
+    <a class="btn btn-primary" href="/contact.php">Request a custom quote</a>
   </div>
 </section>
 

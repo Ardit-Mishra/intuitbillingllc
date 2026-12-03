@@ -9,4 +9,6 @@
   <url><loc>https://intuitbillings.com/terms.php</loc><priority>0.3</priority></url>
   <url><loc>https://intuitbillings.com/privacy.php</loc><priority>0.3</priority></url>
   <url><loc>https://intuitbillings.com/refunds.php</loc><priority>0.3</priority></url>
+  <url><loc>https://intuitbillings.com/billing.php</loc><priority>0.3</priority></url>
+  <url><loc>https://intuitbillings.com/delivery.php</loc><priority>0.3</priority></url>
 </urlset>

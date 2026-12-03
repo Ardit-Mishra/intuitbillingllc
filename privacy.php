@@ -34,14 +34,11 @@ include __DIR__ . '/includes/header.php';
       inquiry and prepare a quote.
     </p>
 
-    <h3>When you pay an invoice</h3>
+    <h3>When we invoice you</h3>
     <p>
-      Our payment page collects your name, email address, the amount and an optional invoice
-      number. <strong>Card details are entered directly into a secure field hosted by Square and
-      are never transmitted to, processed by, or stored on our servers.</strong> We receive only a
-      confirmation containing the payment amount, the card brand, the last four digits and a
-      transaction reference. Square&rsquo;s own handling of your card data is governed by
-      <a href="https://squareup.com/us/en/legal/general/privacy" target="_blank" rel="noopener">Square&rsquo;s privacy notice</a>.
+      We use invoice and billing information needed to document the agreed services and payments.
+      Online card entry is not currently available on this website. Do not send card details through
+      the public contact form.
     </p>
 
     <h3>When you become a client</h3>
@@ -54,15 +51,15 @@ include __DIR__ . '/includes/header.php';
 
     <h3>Automatically</h3>
     <p>
-      Our server logs the IP address and browser user-agent attached to form submissions, as a
-      record of who sent what and to detect automated abuse. This site sets no advertising or
+      Netlify processes contact form submissions and may record technical information needed to
+      operate and protect the service. This site sets no advertising or
       analytics cookies and runs no tracking pixels. Your light/dark theme preference is stored
       in your own browser&rsquo;s local storage and is never sent to us.
     </p>
 
     <h2>Third parties your browser contacts</h2>
     <ul class="check-list">
-      <li><?= icon('check') ?><span><strong>Square</strong> &mdash; loads the secure card field and processes payments, on the payment page only.</span></li>
+      <li><?= icon('check') ?><span><strong>Netlify</strong> &mdash; hosts this website and processes public contact form submissions.</span></li>
       <li><?= icon('check') ?><span><strong>Google Fonts</strong> &mdash; serves the typefaces used on this site. Google receives your IP address as part of that request.</span></li>
     </ul>
     <p>We do not sell, rent or trade your personal information to anyone, for any purpose, ever.</p>
@@ -70,7 +67,7 @@ include __DIR__ . '/includes/header.php';
     <h2>Who else sees your information</h2>
     <p>We share information only with:</p>
     <ul class="check-list">
-      <li><?= icon('check') ?><span>Service providers who process it on our behalf under contract &mdash; our payment processor, accounting software platforms, payroll providers and secure document storage.</span></li>
+      <li><?= icon('check') ?><span>Service providers involved in the services you engage us for, including website hosting, accounting software platforms, payroll providers and document storage.</span></li>
       <li><?= icon('check') ?><span>Your own CPA, attorney or advisors, when you ask us to.</span></li>
       <li><?= icon('check') ?><span>Government authorities, where the law requires it of us.</span></li>
     </ul>
@@ -86,7 +83,7 @@ include __DIR__ . '/includes/header.php';
     <h2>How we protect it</h2>
     <ul class="check-list">
       <li><?= icon('check') ?><span>Transport encryption (TLS) across the whole site.</span></li>
-      <li><?= icon('check') ?><span>Card data is never handled by us &mdash; it goes directly to Square, a PCI-DSS Level 1 certified processor.</span></li>
+      <li><?= icon('check') ?><span>Do not submit card details through the contact form; this website does not currently accept online card payments.</span></li>
       <li><?= icon('check') ?><span>Two-factor authentication on every system that holds client data.</span></li>
       <li><?= icon('check') ?><span>Read-only bank connections, so we can see transactions but never move money.</span></li>
       <li><?= icon('check') ?><span>Access removed on the day an engagement ends or a team member leaves.</span></li>

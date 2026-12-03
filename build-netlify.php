@@ -12,7 +12,7 @@ if (!is_dir($dist) && !mkdir($dist, 0775, true)) {
 
 $pages = [
     'index', 'services', 'pricing', 'about', 'contact', 'thanks',
-    'pay', 'terms', 'privacy', 'refunds', '404',
+    'pay', 'terms', 'privacy', 'refunds', 'billing', 'delivery', '404',
 ];
 foreach ($pages as $page) {
     $_SERVER['SCRIPT_NAME'] = '/' . $page . '.php';
@@ -24,7 +24,7 @@ foreach ($pages as $page) {
         throw new RuntimeException('Page failed to render: ' . $page);
     }
     $html = preg_replace('~(?<=/)(index)\.php(?=[#?"\x27])~', 'index.html', $html);
-    $html = preg_replace('~(?<=/)(services|pricing|about|contact|thanks|pay|terms|privacy|refunds|404)\.php(?=[#?"\x27])~', '$1.html', $html);
+    $html = preg_replace('~(?<=/)(services|pricing|about|contact|thanks|pay|terms|privacy|refunds|billing|delivery|404)\.php(?=[#?"\x27])~', '$1.html', $html);
     file_put_contents($dist . '/' . $page . '.html', $html);
 }
 
@@ -42,7 +42,7 @@ foreach ($iterator as $file) {
 
 $sitemap = file_get_contents($root . '/sitemap.xml');
 $sitemap = str_replace('https://intuitbillings.com', 'https://intuitbillingsllc.com', $sitemap);
-$sitemap = preg_replace('~/(services|pricing|about|contact|pay|terms|privacy|refunds)\.php~', '/$1.html', $sitemap);
+$sitemap = preg_replace('~/(services|pricing|about|contact|pay|terms|privacy|refunds|billing|delivery)\.php~', '/$1.html', $sitemap);
 file_put_contents($dist . '/sitemap.xml', $sitemap);
 file_put_contents($dist . '/robots.txt', "User-agent: *\nAllow: /\nDisallow: /thanks.html\nSitemap: /sitemap.xml\n");
 echo 'Rendered ' . count($pages) . " pages to dist\n";

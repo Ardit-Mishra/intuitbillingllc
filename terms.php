@@ -54,19 +54,18 @@ include __DIR__ . '/includes/header.php';
     <h2>4. Fees and payment</h2>
     <p>
       Fees are as stated in your engagement letter and are quoted in US dollars. Monthly service is
-      billed in advance; project work is billed as agreed in writing before it starts. Invoices are
-      due on receipt. Accounts more than 30 days overdue may have work suspended after written
-      notice, and we may charge interest of 1.5% per month on overdue balances where law allows.
+      billed as stated in the accepted agreement; project work is billed as agreed in writing before it starts. Invoices are
+      due according to the invoice. Any late-payment consequence must be specified in the accepted
+      agreement and permitted by law.
       Billing, cancellation and refunds are set out in our
       <a href="/refunds.php">Refund &amp; Cancellation Policy</a>, which forms part of these terms.
     </p>
 
     <h2>5. Payment processing</h2>
     <p>
-      Card payments are processed by Square, Inc. We never receive or store your full card number.
-      By paying through this site you also accept Square&rsquo;s applicable terms. You confirm that
-      you are authorised to use the card presented and that the details you give are accurate.
-      Card charges appear on your statement as <strong><?= e(cfg('legal.descriptor')) ?></strong>.
+      Online card payments are currently unavailable on this site. If card payments are enabled
+      later, the checkout will identify the processor and applicable payment terms before you pay.
+      See our <a href="/billing.php">Billing &amp; Payment Policy</a> for invoice and subscription information.
     </p>
 
     <h2>6. Confidentiality</h2>

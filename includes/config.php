@@ -13,7 +13,9 @@ $site = [
         'phone'       => '+1 (800) 986-5516',
         'phone_e164'  => '+18009865516',
         'email'       => 'customersupport@intuitbillings.com',
-        'address'     => 'Chicago',
+        'billing_email' => 'intuitbillingllc@gmail.com',
+        'website'     => 'intuitbillingsllc.com',
+        'address'     => '7410 N Hoyne Ave',
         'city'        => 'Chicago, IL 60645',
         'hours'       => 'Mon–Fri, 8:00am – 6:00pm PT',
         'response'    => 'We reply to every inquiry within one business day.',
@@ -40,7 +42,7 @@ $site = [
         ['value' => '10 days',  'label' => 'to close your books, every month'],
         ['value' => 'Flat fee', 'label' => 'agreed in writing before we start'],
         ['value' => '1 day',    'label' => 'to answer any email you send us'],
-        ['value' => 'No lock‑in', 'label' => 'month-to-month, cancel any time'],
+        ['value' => 'Flexible billing', 'label' => 'monthly plans and quoted annual options'],
     ],
 
     'services' => [
@@ -48,7 +50,7 @@ $site = [
             'slug'  => 'monthly-bookkeeping',
             'icon'  => 'ledger',
             'title' => 'Monthly Bookkeeping',
-            'blurb' => 'Every transaction categorized, every account reconciled, and a closed set of books in your inbox by the 10th.',
+            'blurb' => 'Transaction categorization, general ledger reconciliation, and organized monthly financial records.',
             'points' => [
                 'Bank, credit card and loan reconciliation',
                 'Accounts payable and receivable tracking',
@@ -72,7 +74,7 @@ $site = [
             'slug'  => 'financial-reporting',
             'icon'  => 'chart',
             'title' => 'Financial Reporting',
-            'blurb' => 'P&amp;L, balance sheet and cash-flow statements with a plain-English summary of what actually changed.',
+            'blurb' => 'Financial statement preparation, billing and accounting support, and a plain-English summary of what changed.',
             'points' => [
                 'Monthly statement package',
                 'Budget-to-actual variance reporting',
@@ -83,12 +85,12 @@ $site = [
         [
             'slug'  => 'payroll',
             'icon'  => 'people',
-            'title' => 'Payroll Support',
-            'blurb' => 'Run payroll on time with the right withholdings, and keep it reconciled to the general ledger.',
+            'title' => 'Payroll Processing &amp; Record Management',
+            'blurb' => 'Subscription-based support for payroll processing, payroll record maintenance, financial record organization, and payroll-to-ledger reconciliation.',
             'points' => [
                 'Payroll processed in Gusto, ADP or Paychex',
                 'New-hire and contractor onboarding',
-                'Payroll liability reconciliation',
+                'Payroll record management and liability reconciliation',
                 'Year-end W-2 and 1099-NEC filing',
             ],
         ],
@@ -168,7 +170,7 @@ $site = [
 
     'steps' => [
         ['title' => 'Free 30-minute call', 'body' => 'We look at your current file together, find what is broken, and tell you honestly whether you need us.'],
-        ['title' => 'Flat-fee proposal',   'body' => 'You get a written scope and a fixed monthly price. No hourly surprises, no annual lock-in.'],
+        ['title' => 'Clear proposal',   'body' => 'You get a written scope and pricing for the monthly or quoted annual arrangement you choose.'],
         ['title' => 'Onboarding in 7 days','body' => 'We take over your file, clean up the opening balances and set a close calendar you can plan around.'],
         ['title' => 'Books closed monthly','body' => 'Statements land by the 10th with a short note on what moved and what needs your attention.'],
     ],
@@ -191,15 +193,15 @@ $site = [
         ],
         [
             'icon'  => 'shield',
-            'title' => 'Nothing to lose by trying us',
-            'body'  => 'Month-to-month with 30 days notice, no setup fee, and your file is exported back to you free whenever you ask. Leaving is as easy as joining.',
+            'title' => 'Choose a billing arrangement',
+            'body'  => 'Choose a standard monthly plan or ask about a custom annual arrangement. We put the scope, price and cancellation terms in writing before you sign.',
         ],
     ],
 
     'faqs' => [
         [
             'q' => 'You are a new practice. Why should I trust you with my books?',
-            'a' => 'Fair question, and we would rather answer it than dress it up. Intuit Billings is new, so you will not find a wall of reviews here — what you get instead is the owner doing your books personally, a written close checklist you can audit every month, founding-client pricing held for as long as you stay, and no contract tying you in if we do not deliver. Ask us for a reference as soon as we have clients happy to give one; until then, judge us on the first month.',
+            'a' => 'Intuit Billings is a new practice, so we do not present invented reviews. We explain our scope and pricing in writing, and you can ask us how we will deliver and document the work before you engage us.',
         ],
         [
             'q' => 'Do you work with QuickBooks, Xero, or something else?',
@@ -219,12 +221,20 @@ $site = [
         ],
         [
             'q' => 'Is there a contract or a minimum term?',
-            'a' => 'No annual contract. Monthly service is month-to-month with 30 days notice. Catch-up projects are a fixed fee agreed in writing before we start.',
+            'a' => 'Standard monthly plans and quoted annual arrangements have different terms. Your written agreement states the subscription period, renewal, notice, and cancellation terms before you pay.',
         ],
         [
             'q' => 'How do you keep my financial data secure?',
             'a' => 'Bank connections are read-only, documents move through an encrypted client portal rather than email, every team member uses hardware two-factor authentication, and access is removed the day an engagement ends.',
         ],
+        ['q' => 'Do you offer monthly and annual subscriptions?', 'a' => 'The published plans show monthly prices. Custom annual arrangements may be quoted separately. The subscription period, renewal terms and cancellation rules are set out in your written agreement before you pay.'],
+        ['q' => 'Do you provide payroll services?', 'a' => 'We offer payroll processing support, payroll record management and payroll-to-ledger reconciliation. The exact tasks and any payroll platform costs are specified in your proposal.'],
+        ['q' => 'How much do your services cost?', 'a' => 'Standard monthly plans are Starter $299, Growth $549 and Full-Service $949. Customized work, payroll requirements and annual arrangements are quoted based on scope; you receive the total before payment.'],
+        ['q' => 'How will I receive my invoice?', 'a' => 'We provide an invoice or written billing document showing the services, amount due, currency and payment instructions. Contact support if you need another copy.'],
+        ['q' => 'What happens if my payment is declined?', 'a' => 'A declined payment is not a completed charge. Contact customer support for the outstanding amount and available payment options; any service or late-payment consequences are governed by your written agreement.'],
+        ['q' => 'What is your cancellation and refund policy?', 'a' => 'It depends on your subscription or project agreement and work already delivered. See our Refund & Cancellation Policy and the terms on your invoice or engagement letter.'],
+        ['q' => 'Do you have a physical office?', 'a' => 'Our listed business address is 7410 N Hoyne Ave, Chicago, IL 60645. Services can be delivered remotely; contact us before visiting in person.'],
+        ['q' => 'How do I contact customer support?', 'a' => 'Email customersupport@intuitbillings.com or call +1 (800) 986-5516 during the hours listed on our contact page.'],
     ],
 
     'industries' => [

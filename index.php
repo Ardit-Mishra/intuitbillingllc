@@ -11,9 +11,9 @@ include __DIR__ . '/includes/header.php';
       <span class="eyebrow">Bookkeeping for US small businesses</span>
       <h1>Books you can <em>finally trust</em>.</h1>
       <p class="hero-lede">
-        Intuit Billings keeps your transactions categorized, your accounts reconciled and your
-        statements closed by the 10th of every month — for a flat fee you agree to
-        up front. No hourly billing, no annual contract, no surprises in March.
+        Intuit Billings keeps your transactions categorized, your accounts reconciled,
+        your payroll records maintained, and your financial statements organized — with
+        transparent pricing, flexible subscription options, and dedicated bookkeeping support.
       </p>
 
       <div class="hero-cta">

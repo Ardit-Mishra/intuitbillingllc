@@ -93,6 +93,8 @@
         <a href="/terms.php">Terms of Service</a>
         <a href="/privacy.php">Privacy Policy</a>
         <a href="/refunds.php">Refunds &amp; Cancellation</a>
+        <a href="/billing.php">Billing &amp; Payment</a>
+        <a href="/delivery.php">Service Delivery</a>
       </nav>
     </div>
   </div>

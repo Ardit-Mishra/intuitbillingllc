@@ -39,12 +39,7 @@ include __DIR__ . '/includes/header.php';
             <?php endforeach; ?>
           </ul>
           <p class="mt-md" style="font-size:.9rem;color:var(--muted)">
-            Included in
-            <?php if ($index < 3): ?>
-              every plan.
-            <?php else: ?>
-              Growth and Full-Service, or available as an add-on.
-            <?php endif; ?>
+            Your written proposal confirms which tasks are included and any additional charge.
             <a href="/pricing.php">Compare plans</a>.
           </p>
         </div>
