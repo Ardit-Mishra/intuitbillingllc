@@ -59,8 +59,8 @@ include __DIR__ . '/includes/header.php';
       <p>
         Intuit Billings is a new practice and we are not going to pretend otherwise with invented numbers.
         We are taking on a deliberately small number of founding clients so each one gets the
-        owner's attention, at a rate we hold for as long as they stay. There is no contract: if
-        the first month does not convince you, you leave with your file and owe nothing further.
+        owner's attention. We explain the scope, subscription period and cancellation terms
+        before you start, so you can choose the arrangement that fits your business.
       </p>
     </div>
 

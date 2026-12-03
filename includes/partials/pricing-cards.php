@@ -16,7 +16,7 @@
       </ul>
       <a class="btn <?= $plan['featured'] ? 'btn-primary' : 'btn-ghost' ?> btn-block"
          href="/contact.php?plan=<?= urlencode($plan['name']) ?>">Get started</a>
-      <p class="price-foot">Month-to-month. Cancel with 30 days notice.</p>
+      <p class="price-foot">Monthly price shown. Cancellation terms are confirmed in writing.</p>
     </div>
   <?php endforeach; ?>
 </div>
